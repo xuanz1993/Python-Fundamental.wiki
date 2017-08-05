@@ -6,7 +6,8 @@
 * tables
 * forms
   * types:text,email,password,submit,color,radio
+  * select,option
 ```
 <input type="" name="" value="" placeholder="" required />
 ```
-  * select,option
+   
